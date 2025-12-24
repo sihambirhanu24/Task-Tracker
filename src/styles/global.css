@@ -1,0 +1,143 @@
+:root {
+  --bg: #447794;
+  --card: #ffffff;
+  --text: #FFFCFC;
+  --muted: #6b7280;
+  --primary: #123249;
+  
+  --border: #e5e7eb;
+}
+
+* {
+  box-sizing: border-box;
+    margin: 0;
+  padding: 0;
+  
+}
+
+body {
+  margin: 0;
+  font-family:cursive;
+  background: var(--bg);
+  color: var(--text);
+}
+
+
+.app {
+  max-width:600px;
+  margin: 2rem auto;
+  padding: 1rem;
+}
+
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+   margin: 0;
+}
+
+.h1 {
+   
+  margin: 0;
+  font-size: 1.8rem;
+  font-family: cursive;
+}
+
+.nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: var(--primary);
+  font-weight: 700;
+   font-family: cursive;
+}
+
+.nav a:hover {
+  text-decoration: underline;
+}
+
+
+.task-input {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+input {
+  flex: 1;
+  padding: 0.6rem 0.7rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+   font-family: cursive;
+}
+
+button {
+   font-family: cursive;
+  padding: 0.6rem 1rem;
+  border-radius: 6px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.primary {
+  background: var(--primary);
+  color: rgb(236, 229, 229);
+  font-size: 1rem;
+    font-weight: bold;
+}
+
+.primary:hover {
+  opacity: 0.9;
+}
+
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10rem;           
+  background: var(--card);
+  padding: 0.7rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  margin-bottom: 0.6rem;
+}
+.task-text {
+  margin-right: 1rem;  
+}
+
+
+.task-left {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.task.completed span {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+.delete-btn {
+ background-color: var(--primary); 
+    color: var(--text);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.delete-btn:hover {
+  opacity: 0.9;
+}
+
+/* Empty text */
+.empty {
+  color: var(--muted);
+  text-align: center;
+}
